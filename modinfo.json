@@ -1,0 +1,22 @@
+{
+	"name": "LazyHelper",
+	"description": "First test mod for Conan Exiles Enhanced Dev Kit.",
+	"changeNote": "Initial test build.",
+	"author": "Andrzej Siwek",
+	"authorUrl": "",
+	"versionMajor": 1,
+	"versionMinor": 0,
+	"versionBuild": 1,
+	"bRequiresLoadOnStartup": false,
+	"steamPublishedFileId": "",
+	"steamTestLivePublishedFileId": "",
+	"steamWorkshopFileIds":
+	{
+	},
+	"steamVisibility": 2,
+	"folderName": "LazyHelper",
+	"revisionNumber": 0,
+	"snapshotId": 0,
+	"fileSize": 0,
+	"minimumVersion": "Enhanced"
+}

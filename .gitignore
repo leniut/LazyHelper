@@ -1,0 +1,18 @@
+# Unreal/generated local files
+Saved/
+Intermediate/
+DerivedDataCache/
+Binaries/
+.vs/
+.vscode/
+
+# Built mod artifacts
+*.pak
+*.mod
+
+# Local/editor noise
+*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
